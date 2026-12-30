@@ -102,5 +102,5 @@ For full technical internals, MVVM architecture, PhotoKit caching details, and i
 ## Developer
 
 Made by **Arkananta Irsyadillah**  
-- GitHub: [@ArkanantaIrWeb](https://github.com/nullkira)
+- GitHub: [@Anonymous-Kira](https://github.com/nullkira)
 - Instagram: [@flyto.sugar](https://instagram.com/flyto.sugar)
